@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T18:35:39.377Z",
+  "generated": "2026-11-30T18:37:33.949Z",
   "total": 10661,
   "channels": [
     {
@@ -188941,55 +188941,6 @@
         "lastSeen": "2026-10-14T10:01:10.867Z",
         "lastProbed": "2026-11-29T22:25:29.899Z",
         "recentResults": [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-      }
-    },
-    {
-      "id": "HumaBetangTV.id",
-      "name": "Huma Betang TV",
-      "country": "ID",
-      "categories": [
-        "news"
-      ],
-      "languages": [],
-      "showLanguage": false,
-      "channelLogo": "https://i.imgur.com/xBTqOEu.png",
-      "website": "https://humabetang.com/",
-      "tv": true,
-      "radio": false,
-      "ytId": null,
-      "alive": false,
-      "probe": true,
-      "hide": false,
-      "needsProxy": false,
-      "geoBlocked": false,
-      "editName": true,
-      "editCountry": true,
-      "editChannelLogo": true,
-      "source": "iptv",
-      "replaced_by": null,
-      "addedAt": null,
-      "streamUrls": [
-        "https://v3.siar.us/humabetangtv/live/playlist.m3u8"
-      ],
-      "streamMeta": [
-        {
-          "source": "iptv",
-          "referrer": null,
-          "userAgent": null,
-          "linkTotalCount": 126
-        }
-      ],
-      "referrer": null,
-      "userAgent": null,
-      "uptime": {
-        "score": 0,
-        "aliveCount": 9,
-        "totalCount": 217,
-        "consecutiveAlive": 0,
-        "consecutiveFailures": 134,
-        "lastSeen": "2026-06-03T09:27:38.040Z",
-        "lastProbed": "2026-11-29T22:25:06.578Z",
-        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
       }
     },
     {
@@ -380288,7 +380239,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -380348,31 +380299,34 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 125,
+          "linkTotalCount": 126,
           "linkAliveCount": 102
         },
         {
-          "linkTotalCount": 40,
+          "linkTotalCount": 41,
           "linkAliveCount": 18
         },
         {
           "source": "iptv",
           "referrer": null,
-          "userAgent": null
+          "userAgent": null,
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 245,
-        "totalCount": 327,
-        "consecutiveAlive": 205,
+        "aliveCount": 246,
+        "totalCount": 328,
+        "consecutiveAlive": 206,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:02:46.897Z",
-        "lastProbed": "2026-11-30T02:02:46.897Z",
+        "lastSeen": "2026-11-30T18:36:50.609Z",
+        "lastProbed": "2026-11-30T18:36:50.609Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+      },
+      "slow": true
     },
     {
       "id": "Multimuzyka.ru",
@@ -380464,7 +380418,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -380511,21 +380465,24 @@
         {
           "source": "iptv",
           "referrer": null,
-          "userAgent": null
+          "userAgent": null,
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 266,
-        "totalCount": 272,
-        "consecutiveAlive": 213,
+        "aliveCount": 267,
+        "totalCount": 273,
+        "consecutiveAlive": 214,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:19.770Z",
-        "lastProbed": "2026-11-30T02:01:19.770Z",
+        "lastSeen": "2026-11-30T18:36:18.141Z",
+        "lastProbed": "2026-11-30T18:36:18.141Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+      },
+      "slow": true
     },
     {
       "id": "MuzSoyuz.ru",
@@ -380600,7 +380557,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -380648,38 +380605,38 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 189,
+          "linkTotalCount": 190,
           "linkAliveCount": 37
         },
         {
-          "linkTotalCount": 186,
+          "linkTotalCount": 187,
           "linkAliveCount": 151
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 33,
+          "linkTotalCount": 34,
           "linkAliveCount": 21
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 23,
-          "linkAliveCount": 23
+          "linkTotalCount": 24,
+          "linkAliveCount": 24
         }
       ],
       "referrer": null,
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
       "uptime": {
         "score": 100,
-        "aliveCount": 269,
-        "totalCount": 335,
-        "consecutiveAlive": 269,
+        "aliveCount": 270,
+        "totalCount": 336,
+        "consecutiveAlive": 270,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:02:53.920Z",
-        "lastProbed": "2026-11-30T02:02:53.920Z",
+        "lastSeen": "2026-11-30T18:37:02.110Z",
+        "lastProbed": "2026-11-30T18:37:02.110Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "domainBlockedLinks": [
@@ -380687,7 +380644,8 @@
           "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8",
           "blockedAt": "2026-11-03T17:34:17.574Z"
         }
-      ]
+      ],
+      "slow": true
     },
     {
       "id": "Muzhskoekino.ru",
@@ -381042,7 +381000,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -381084,22 +381042,23 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 143,
-          "linkAliveCount": 143
+          "linkTotalCount": 144,
+          "linkAliveCount": 144
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 263,
-        "totalCount": 265,
-        "consecutiveAlive": 263,
+        "aliveCount": 264,
+        "totalCount": 266,
+        "consecutiveAlive": 264,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:25.005Z",
-        "lastProbed": "2026-11-30T02:01:25.005Z",
+        "lastSeen": "2026-11-30T18:36:18.142Z",
+        "lastProbed": "2026-11-30T18:36:18.142Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+      },
+      "slow": true
     },
     {
       "id": "nashatema.ru",
@@ -382065,7 +382024,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -382074,13 +382033,20 @@
       "replaced_by": null,
       "addedAt": null,
       "streamUrls": [
+        "http://s7.merlive.am/Nostalgia/index.m3u8",
         "http://176.118.197.101/Nostalgiya/index.m3u8",
         "https://fs.uplink.kz/nostalgia/mono.m3u8?token=onlinetv",
         "http://hls127.freeott.top:8080/Nostalgiya/video.m3u8",
-        "http://31.148.48.15/Nostalgiya/index.m3u8",
-        "http://s7.merlive.am/Nostalgia/index.m3u8"
+        "http://31.148.48.15/Nostalgiya/index.m3u8"
       ],
       "streamMeta": [
+        {
+          "source": "iptv",
+          "referrer": null,
+          "userAgent": null,
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
+        },
         {
           "source": "iptv",
           "referrer": null,
@@ -382108,25 +382074,21 @@
           "userAgent": null,
           "linkTotalCount": 189,
           "linkAliveCount": 12
-        },
-        {
-          "source": "iptv",
-          "referrer": null,
-          "userAgent": null
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 261,
-        "totalCount": 268,
-        "consecutiveAlive": 129,
+        "aliveCount": 262,
+        "totalCount": 269,
+        "consecutiveAlive": 130,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:58.804Z",
-        "lastProbed": "2026-11-30T02:01:58.804Z",
+        "lastSeen": "2026-11-30T18:36:18.141Z",
+        "lastProbed": "2026-11-30T18:36:18.141Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+      },
+      "slow": true
     },
     {
       "id": "NovyVek.ru",
@@ -382244,7 +382206,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -382281,7 +382243,7 @@
           "linkAliveCount": 176
         },
         {
-          "linkTotalCount": 186,
+          "linkTotalCount": 187,
           "linkAliveCount": 174
         }
       ],
@@ -382289,14 +382251,15 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 241,
-        "totalCount": 243,
-        "consecutiveAlive": 240,
+        "aliveCount": 242,
+        "totalCount": 244,
+        "consecutiveAlive": 241,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:42.233Z",
-        "lastProbed": "2026-11-30T02:01:42.233Z",
+        "lastSeen": "2026-11-30T18:35:51.796Z",
+        "lastProbed": "2026-11-30T18:35:51.796Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+      },
+      "slow": true
     },
     {
       "id": "NTM.ru",
@@ -382422,7 +382385,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -382447,46 +382410,47 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 208,
-          "linkAliveCount": 203
+          "linkTotalCount": 209,
+          "linkAliveCount": 204
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 188,
+          "linkTotalCount": 189,
           "linkAliveCount": 42
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 163,
-          "linkAliveCount": 150
+          "linkTotalCount": 164,
+          "linkAliveCount": 151
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 124,
+          "linkTotalCount": 125,
           "linkAliveCount": 102
         },
         {
           "source": "iptv",
           "referrer": null,
-          "userAgent": null
+          "userAgent": null,
+          "linkTotalCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 280,
-        "totalCount": 322,
-        "consecutiveAlive": 238,
+        "aliveCount": 281,
+        "totalCount": 323,
+        "consecutiveAlive": 239,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:03:22.617Z",
-        "lastProbed": "2026-11-30T02:03:22.617Z",
+        "lastSeen": "2026-11-30T18:37:33.911Z",
+        "lastProbed": "2026-11-30T18:37:33.911Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "domainBlockedLinks": [
@@ -382494,7 +382458,8 @@
           "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8",
           "blockedAt": "2026-11-03T17:34:17.574Z"
         }
-      ]
+      ],
+      "slow": true
     },
     {
       "id": "NTVLaw.ru",
@@ -382511,7 +382476,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -382550,20 +382515,21 @@
         {
           "source": "iptv",
           "referrer": null,
-          "userAgent": null
+          "userAgent": null,
+          "linkTotalCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 275,
-        "totalCount": 303,
-        "consecutiveAlive": 64,
+        "aliveCount": 276,
+        "totalCount": 304,
+        "consecutiveAlive": 65,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:46.610Z",
-        "lastProbed": "2026-11-30T02:01:46.610Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-11-30T18:36:05.186Z",
+        "lastProbed": "2026-11-30T18:36:05.186Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -382586,7 +382552,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -382620,33 +382586,35 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 124,
+          "linkTotalCount": 125,
           "linkAliveCount": 69
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 99,
+          "linkTotalCount": 100,
           "linkAliveCount": 7
         },
         {
           "source": "iptv",
           "referrer": null,
-          "userAgent": null
+          "userAgent": null,
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 238,
-        "totalCount": 326,
-        "consecutiveAlive": 17,
+        "aliveCount": 239,
+        "totalCount": 327,
+        "consecutiveAlive": 18,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:40.588Z",
-        "lastProbed": "2026-11-30T02:01:40.588Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-11-30T18:36:35.749Z",
+        "lastProbed": "2026-11-30T18:36:35.749Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -382667,7 +382635,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -382705,27 +382673,30 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 99,
+          "linkTotalCount": 100,
           "linkAliveCount": 7
         },
         {
           "source": "iptv",
           "referrer": null,
-          "userAgent": null
+          "userAgent": null,
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 277,
-        "totalCount": 302,
-        "consecutiveAlive": 240,
+        "aliveCount": 278,
+        "totalCount": 303,
+        "consecutiveAlive": 241,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:33.201Z",
-        "lastProbed": "2026-11-30T02:01:33.201Z",
+        "lastSeen": "2026-11-30T18:36:18.958Z",
+        "lastProbed": "2026-11-30T18:36:18.958Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+      },
+      "slow": true
     },
     {
       "id": "NTVStyle.ru",
@@ -382744,7 +382715,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -382776,7 +382747,7 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 100,
+          "linkTotalCount": 101,
           "linkAliveCount": 7
         }
       ],
@@ -382784,14 +382755,15 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 275,
-        "totalCount": 303,
-        "consecutiveAlive": 64,
+        "aliveCount": 276,
+        "totalCount": 304,
+        "consecutiveAlive": 65,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:51.536Z",
-        "lastProbed": "2026-11-30T02:01:51.536Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+        "lastSeen": "2026-11-30T18:35:52.414Z",
+        "lastProbed": "2026-11-30T18:35:52.414Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      "slow": true
     },
     {
       "id": "NTVVitrina.ru",
@@ -382861,7 +382833,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -382894,27 +382866,30 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 99,
+          "linkTotalCount": 100,
           "linkAliveCount": 7
         },
         {
           "source": "iptv",
           "referrer": null,
-          "userAgent": null
+          "userAgent": null,
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 275,
-        "totalCount": 301,
-        "consecutiveAlive": 151,
+        "aliveCount": 276,
+        "totalCount": 302,
+        "consecutiveAlive": 152,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:33.238Z",
-        "lastProbed": "2026-11-30T02:01:33.238Z",
+        "lastSeen": "2026-11-30T18:36:25.260Z",
+        "lastProbed": "2026-11-30T18:36:25.260Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+      },
+      "slow": true
     },
     {
       "id": "NVKSakha.ru",
@@ -383174,7 +383149,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -383200,18 +383175,18 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 189,
+          "linkTotalCount": 190,
           "linkAliveCount": 176
         },
         {
-          "linkTotalCount": 186,
+          "linkTotalCount": 187,
           "linkAliveCount": 174
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 99,
+          "linkTotalCount": 100,
           "linkAliveCount": 7
         }
       ],
@@ -383219,14 +383194,15 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 267,
-        "totalCount": 279,
-        "consecutiveAlive": 240,
+        "aliveCount": 268,
+        "totalCount": 280,
+        "consecutiveAlive": 241,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:37.128Z",
-        "lastProbed": "2026-11-30T02:01:37.128Z",
+        "lastSeen": "2026-11-30T18:36:31.073Z",
+        "lastProbed": "2026-11-30T18:36:31.073Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+      },
+      "slow": true
     },
     {
       "id": "Okhotairybalka.ru",
@@ -383248,7 +383224,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -383273,27 +383249,30 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 188,
+          "linkTotalCount": 189,
           "linkAliveCount": 173
         },
         {
           "source": "iptv",
           "referrer": null,
-          "userAgent": null
+          "userAgent": null,
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 246,
-        "totalCount": 254,
-        "consecutiveAlive": 239,
+        "aliveCount": 247,
+        "totalCount": 255,
+        "consecutiveAlive": 240,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:26.378Z",
-        "lastProbed": "2026-11-30T02:01:26.378Z",
+        "lastSeen": "2026-11-30T18:36:25.270Z",
+        "lastProbed": "2026-11-30T18:36:25.270Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+      },
+      "slow": true
     },
     {
       "id": "OkkoFutbol.ru",
@@ -383599,7 +383578,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -383620,21 +383599,21 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 209,
-          "linkAliveCount": 199
+          "linkTotalCount": 210,
+          "linkAliveCount": 200
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 268,
-        "totalCount": 284,
-        "consecutiveAlive": 38,
+        "aliveCount": 269,
+        "totalCount": 285,
+        "consecutiveAlive": 39,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:53.806Z",
-        "lastProbed": "2026-11-30T02:01:53.806Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-11-30T18:36:05.801Z",
+        "lastProbed": "2026-11-30T18:36:05.801Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -383777,7 +383756,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -383802,14 +383781,14 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 126,
+          "linkTotalCount": 127,
           "linkAliveCount": 104
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 204,
+          "linkTotalCount": 205,
           "linkAliveCount": 21
         }
       ],
@@ -383817,12 +383796,12 @@
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
       "uptime": {
         "score": 100,
-        "aliveCount": 208,
-        "totalCount": 326,
-        "consecutiveAlive": 126,
+        "aliveCount": 209,
+        "totalCount": 327,
+        "consecutiveAlive": 127,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:02:21.529Z",
-        "lastProbed": "2026-11-30T02:02:21.529Z",
+        "lastSeen": "2026-11-30T18:36:52.428Z",
+        "lastProbed": "2026-11-30T18:36:52.428Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "domainBlockedLinks": [
@@ -383830,7 +383809,8 @@
           "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8",
           "blockedAt": "2026-11-03T17:34:17.575Z"
         }
-      ]
+      ],
+      "slow": true
     },
     {
       "id": "OTVPrim.ru",
@@ -384040,22 +384020,23 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 208,
-          "linkAliveCount": 200
+          "linkTotalCount": 209,
+          "linkAliveCount": 201
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 266,
-        "totalCount": 304,
-        "consecutiveAlive": 47,
+        "aliveCount": 267,
+        "totalCount": 305,
+        "consecutiveAlive": 48,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:34.814Z",
-        "lastProbed": "2026-11-30T02:01:34.814Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+        "lastSeen": "2026-11-30T18:35:56.656Z",
+        "lastProbed": "2026-11-30T18:35:56.656Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      "slow": true
     },
     {
       "id": "Perviyotdel.ru",
@@ -384125,7 +384106,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -384141,21 +384122,21 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 209,
-          "linkAliveCount": 201
+          "linkTotalCount": 210,
+          "linkAliveCount": 202
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 262,
-        "totalCount": 281,
-        "consecutiveAlive": 23,
+        "aliveCount": 263,
+        "totalCount": 282,
+        "consecutiveAlive": 24,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:47.683Z",
-        "lastProbed": "2026-11-30T02:01:47.683Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-11-30T18:36:17.214Z",
+        "lastProbed": "2026-11-30T18:36:17.214Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -384176,7 +384157,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -384192,22 +384173,23 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 208,
-          "linkAliveCount": 204
+          "linkTotalCount": 209,
+          "linkAliveCount": 205
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 207,
-        "totalCount": 211,
-        "consecutiveAlive": 64,
+        "aliveCount": 208,
+        "totalCount": 212,
+        "consecutiveAlive": 65,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:37.302Z",
-        "lastProbed": "2026-11-30T02:01:37.302Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+        "lastSeen": "2026-11-30T18:36:05.802Z",
+        "lastProbed": "2026-11-30T18:36:05.802Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      "slow": true
     },
     {
       "id": "Pobeda.ru",
@@ -384245,40 +384227,42 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 207,
-          "linkAliveCount": 193
+          "linkTotalCount": 208,
+          "linkAliveCount": 194
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 124,
+          "linkTotalCount": 125,
           "linkAliveCount": 70
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 124,
+          "linkTotalCount": 125,
           "linkAliveCount": 16
         },
         {
           "source": "iptv",
           "referrer": null,
-          "userAgent": null
+          "userAgent": null,
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
       "uptime": {
         "score": 100,
-        "aliveCount": 228,
-        "totalCount": 326,
-        "consecutiveAlive": 21,
+        "aliveCount": 229,
+        "totalCount": 327,
+        "consecutiveAlive": 22,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:02:00.538Z",
-        "lastProbed": "2026-11-30T02:02:00.538Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-11-30T18:36:51.746Z",
+        "lastProbed": "2026-11-30T18:36:51.746Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -384450,7 +384434,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -384468,18 +384452,18 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 124,
-          "linkAliveCount": 123
+          "linkTotalCount": 125,
+          "linkAliveCount": 124
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 189,
+          "linkTotalCount": 190,
           "linkAliveCount": 176
         },
         {
-          "linkTotalCount": 187,
+          "linkTotalCount": 188,
           "linkAliveCount": 173
         }
       ],
@@ -384487,12 +384471,12 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 215,
-        "totalCount": 228,
-        "consecutiveAlive": 189,
+        "aliveCount": 216,
+        "totalCount": 229,
+        "consecutiveAlive": 190,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:48.749Z",
-        "lastProbed": "2026-11-30T02:01:48.749Z",
+        "lastSeen": "2026-11-30T18:36:42.743Z",
+        "lastProbed": "2026-11-30T18:36:42.743Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "domainBlockedLinks": [
@@ -384500,7 +384484,8 @@
           "url": "https://adpnetworkhd-cmd.github.io/iptv/AdventuresHD.m3u8",
           "blockedAt": "2026-08-19T16:21:27.331Z"
         }
-      ]
+      ],
+      "slow": true
     },
     {
       "id": "Prima.ru",
@@ -384535,21 +384520,21 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 188,
-          "linkAliveCount": 181
+          "linkTotalCount": 189,
+          "linkAliveCount": 182
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 288,
-        "totalCount": 324,
-        "consecutiveAlive": 68,
+        "aliveCount": 289,
+        "totalCount": 325,
+        "consecutiveAlive": 69,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:43.043Z",
-        "lastProbed": "2026-11-30T02:01:43.043Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-11-30T18:36:10.524Z",
+        "lastProbed": "2026-11-30T18:36:10.524Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "domainBlockedLinks": [
         {
@@ -384594,22 +384579,23 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 208,
-          "linkAliveCount": 198
+          "linkTotalCount": 209,
+          "linkAliveCount": 199
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 90,
-        "aliveCount": 201,
-        "totalCount": 211,
-        "consecutiveAlive": 8,
+        "aliveCount": 202,
+        "totalCount": 212,
+        "consecutiveAlive": 9,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:44.498Z",
-        "lastProbed": "2026-11-30T02:01:44.498Z",
-        "recentResults": [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+        "lastSeen": "2026-11-30T18:36:09.252Z",
+        "lastProbed": "2026-11-30T18:36:09.252Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      "slow": true
     },
     {
       "id": "ProLyubov.ru",
@@ -384755,33 +384741,34 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 207,
-          "linkAliveCount": 206
+          "linkTotalCount": 208,
+          "linkAliveCount": 207
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 188,
-          "linkAliveCount": 182
+          "linkTotalCount": 189,
+          "linkAliveCount": 183
         },
         {
-          "linkTotalCount": 186,
-          "linkAliveCount": 185
+          "linkTotalCount": 187,
+          "linkAliveCount": 186
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 244,
-        "totalCount": 330,
-        "consecutiveAlive": 240,
+        "aliveCount": 245,
+        "totalCount": 331,
+        "consecutiveAlive": 241,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:02:05.170Z",
-        "lastProbed": "2026-11-30T02:02:05.170Z",
+        "lastSeen": "2026-11-30T18:36:49.549Z",
+        "lastProbed": "2026-11-30T18:36:49.549Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+      },
+      "slow": true
     },
     {
       "id": "Prosveshchenie.ru",
@@ -384819,40 +384806,41 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 208,
-          "linkAliveCount": 207
+          "linkTotalCount": 209,
+          "linkAliveCount": 208
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 189,
-          "linkAliveCount": 188
+          "linkTotalCount": 190,
+          "linkAliveCount": 189
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 189,
-          "linkAliveCount": 188
+          "linkTotalCount": 190,
+          "linkAliveCount": 189
         },
         {
-          "linkTotalCount": 186,
-          "linkAliveCount": 185
+          "linkTotalCount": 187,
+          "linkAliveCount": 186
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 266,
-        "totalCount": 279,
-        "consecutiveAlive": 94,
+        "aliveCount": 267,
+        "totalCount": 280,
+        "consecutiveAlive": 95,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:02:04.965Z",
-        "lastProbed": "2026-11-30T02:02:04.965Z",
-        "recentResults": [1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+        "lastSeen": "2026-11-30T18:36:50.020Z",
+        "lastProbed": "2026-11-30T18:36:50.020Z",
+        "recentResults": [1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      "slow": true
     },
     {
       "id": "Radio1.ru",
@@ -384889,22 +384877,23 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 205,
-          "linkAliveCount": 190
+          "linkTotalCount": 206,
+          "linkAliveCount": 191
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 90,
-        "aliveCount": 189,
-        "totalCount": 204,
-        "consecutiveAlive": 8,
+        "aliveCount": 190,
+        "totalCount": 205,
+        "consecutiveAlive": 9,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:44.336Z",
-        "lastProbed": "2026-11-30T02:01:44.336Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
+        "lastSeen": "2026-11-30T18:36:14.753Z",
+        "lastProbed": "2026-11-30T18:36:14.753Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+      },
+      "slow": true
     },
     {
       "id": "RadioRossii.ru",
@@ -384941,20 +384930,20 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 199,
-          "linkAliveCount": 198
+          "linkTotalCount": 200,
+          "linkAliveCount": 199
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 198,
-        "totalCount": 199,
-        "consecutiveAlive": 166,
+        "aliveCount": 199,
+        "totalCount": 200,
+        "consecutiveAlive": 167,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-11-30T02:01:39.951Z",
-        "lastProbed": "2026-11-30T02:01:39.951Z",
+        "lastSeen": "2026-11-30T18:36:10.520Z",
+        "lastProbed": "2026-11-30T18:36:10.520Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       }
     },
@@ -586080,55 +586069,6 @@
         "lastSeen": "2026-11-30T02:29:32.009Z",
         "lastProbed": "2026-11-30T02:29:32.009Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-      }
-    },
-    {
-      "id": "TVArberia1.xk",
-      "name": "TV Arberia 1",
-      "country": "XK",
-      "categories": [
-        "general"
-      ],
-      "languages": [],
-      "showLanguage": false,
-      "channelLogo": "https://i.imgur.com/zLRzyVS.png",
-      "website": "https://www.rtvarberia.com/rtv-arberia-live/",
-      "tv": true,
-      "radio": false,
-      "ytId": null,
-      "alive": false,
-      "probe": true,
-      "hide": false,
-      "needsProxy": false,
-      "geoBlocked": false,
-      "editName": true,
-      "editCountry": true,
-      "editChannelLogo": true,
-      "source": "iptv",
-      "replaced_by": null,
-      "addedAt": null,
-      "streamUrls": [
-        "https://yayin30.haber100.com/live/rtvarberia/playlist.m3u8"
-      ],
-      "streamMeta": [
-        {
-          "source": "iptv",
-          "referrer": null,
-          "userAgent": null,
-          "linkTotalCount": 126
-        }
-      ],
-      "referrer": null,
-      "userAgent": null,
-      "uptime": {
-        "score": 0,
-        "aliveCount": 9,
-        "totalCount": 217,
-        "consecutiveAlive": 0,
-        "consecutiveFailures": 134,
-        "lastSeen": "2026-06-03T09:37:21.798Z",
-        "lastProbed": "2026-11-29T22:38:14.985Z",
-        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
       }
     },
     {
