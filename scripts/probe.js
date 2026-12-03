@@ -1,4 +1,5 @@
 const cfg  = require('../config')
+const { stampFeed } = require('./lifecycle')
 const { execFile } = require('child_process')
 
 const TIMEOUT_S  = cfg.probe.timeoutSeconds
@@ -545,7 +546,7 @@ const CHANNEL_KEY_ORDER = [
   'tv', 'radio', 'ytId',
   'alive', 'probe', 'hide', 'needsProxy', 'geoBlocked',
   'editName', 'editCountry', 'editChannelLogo',
-  'source', 'replaced_by', 'addedAt',
+  'source', 'replaced_by', 'addedAt', 'modifiedAt', 'changed',
   'streamUrls', 'removedLinks', 'streamMeta', 'referrer', 'userAgent',
   'uptime', 'profileCheck', 'logoCheck',
 ]
@@ -608,6 +609,7 @@ function stringifyFeed(payload) {
 }
 
 function saveFeedFormatted(outputPath, payload) {
+  stampFeed(outputPath, payload)
   require('fs').mkdirSync(require('path').dirname(require('path').resolve(outputPath)), { recursive: true })
   require('fs').writeFileSync(outputPath, stringifyFeed(payload))
 }
@@ -618,13 +620,14 @@ function checkpoint(data, channels, channelMap, outputPath, label, done, total) 
   const run = (cmd, opts = {}) => execSync(cmd, { stdio: 'ignore', timeout: GIT_TIMEOUT_MS, ...opts })
 
   data.channels = channels.map(c => channelMap.get(c.id) || c)
+  stampFeed(outputPath, data)
   const json = stringifyFeed({ ...data, generated: new Date().toISOString() })
   require('fs').writeFileSync(outputPath, json)
   try {
     run('git config user.name "github-actions[bot]"')
     run('git config user.email "github-actions[bot]@users.noreply.github.com"')
     run(`git add ${outputPath}`)
-    for (const extra of [cfg.output.archive, cfg.output.dead, cfg.output.deadLinks, cfg.output.blocked]) {
+    for (const extra of [cfg.output.archive, cfg.output.dead, cfg.output.deadLinks, cfg.output.blocked, cfg.output.registry]) {
       if (extra && require('fs').existsSync(extra)) run(`git add ${extra}`)
     }
     run(`git diff --staged --quiet || git commit -m "chore: ${label} checkpoint [$(date -u '+%Y-%m-%d %H:%M UTC')]"`, { shell: true })

@@ -41,6 +41,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add feeds/hls/channels.json
+          [ -f feeds/registry.json ] && git add feeds/registry.json || true
           [ -f feeds/hls/archive.json ] && git add feeds/hls/archive.json || true
           [ -f feeds/hls/dead.json ] && git add feeds/hls/dead.json || true
           [ -f feeds/hls/deadLinks.json ] && git add feeds/hls/deadLinks.json || true

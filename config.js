@@ -15,6 +15,7 @@ module.exports = {
     dead:           'feeds/hls/dead.json',
     blocked:        'feeds/hls/blocked.json',
     deadLinks:      'feeds/hls/deadLinks.json',
+    registry:       'feeds/registry.json',
   },
 
   schedules: {
