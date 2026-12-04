@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T19:32:15.440Z",
+  "generated": "2026-12-04T19:33:05.660Z",
   "total": 10847,
   "channels": [
     {
@@ -463071,58 +463071,6 @@
       }
     },
     {
-      "id": "UUTV2.tr",
-      "name": "UU TV 2",
-      "country": "TR",
-      "categories": [],
-      "languages": [],
-      "showLanguage": false,
-      "channelLogo": "https://i.imgur.com/FjFjdY5.png",
-      "website": "https://tv.uskudar.edu.tr/",
-      "tv": true,
-      "radio": false,
-      "ytId": null,
-      "alive": false,
-      "probe": true,
-      "hide": false,
-      "needsProxy": false,
-      "geoBlocked": false,
-      "editName": true,
-      "editCountry": true,
-      "editChannelLogo": true,
-      "source": "iptv",
-      "replaced_by": null,
-      "addedAt": "2026-05-25T06:29:00.000Z",
-      "modifiedAt": "2026-11-13T05:13:12.000Z",
-      "changed": [
-        "showLanguage"
-      ],
-      "streamUrls": [
-        "https://uskudarunv.mediatriple.net/uskudarunv/uskudar2/playlist.m3u8"
-      ],
-      "streamMeta": [
-        {
-          "source": "iptv",
-          "referrer": null,
-          "userAgent": null,
-          "linkTotalCount": 129
-        }
-      ],
-      "referrer": null,
-      "userAgent": null,
-      "uptime": {
-        "score": 0,
-        "aliveCount": 17,
-        "totalCount": 220,
-        "consecutiveAlive": 0,
-        "consecutiveFailures": 138,
-        "lastSeen": "2026-06-07T11:49:43.686Z",
-        "lastProbed": "2026-12-03T17:52:05.713Z",
-        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-      },
-      "slow": true
-    },
-    {
       "id": "Van65TV.tr",
       "name": "Van 65 TV",
       "country": "TR",
@@ -646097,17 +646045,18 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
-      "geoBlocked": true,
+      "needsProxy": true,
+      "geoBlocked": false,
       "editName": true,
       "editCountry": true,
       "editChannelLogo": true,
       "source": "abtv",
       "replaced_by": null,
       "addedAt": "2026-12-02T07:35:48.000Z",
-      "modifiedAt": "2026-12-04T12:54:55.180Z",
+      "modifiedAt": "2026-12-04T19:33:05.853Z",
       "changed": [
-        "showLanguage"
+        "geoBlocked",
+        "needsProxy"
       ],
       "streamUrls": [
         "https://amg00658-amg00658c99-vizio-us-7344.playouts.now.amagi.tv/playlist.m3u8"
@@ -646116,22 +646065,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:21.248Z",
+        "lastProbed": "2026-12-04T19:32:21.248Z",
+        "recentResults": [1]
       }
     },
     {
@@ -646207,7 +646156,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -646215,9 +646164,9 @@
       "source": "abtv",
       "replaced_by": null,
       "addedAt": "2026-12-02T07:35:48.000Z",
-      "modifiedAt": "2026-12-04T12:54:55.180Z",
+      "modifiedAt": "2026-12-04T19:33:05.853Z",
       "changed": [
-        "showLanguage"
+        "needsProxy"
       ],
       "streamUrls": [
         "https://linear-684.frequency.stream/mt/vizio/684/hls/master/playlist.m3u8"
@@ -646226,22 +646175,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:20.598Z",
+        "lastProbed": "2026-12-04T19:32:20.598Z",
+        "recentResults": [1]
       }
     },
     {
@@ -646338,22 +646287,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:22.100Z",
+        "lastProbed": "2026-12-04T19:32:22.100Z",
+        "recentResults": [1]
       }
     },
     {
@@ -646446,7 +646395,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -646458,9 +646407,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:19.829Z",
         "recentResults": []
       }
     },
@@ -646500,22 +646449,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:19.785Z",
+        "lastProbed": "2026-12-04T19:32:19.785Z",
+        "recentResults": [1]
       }
     },
     {
@@ -646554,7 +646503,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -646566,9 +646515,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:21.723Z",
         "recentResults": []
       }
     },
@@ -646608,22 +646557,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:21.454Z",
+        "lastProbed": "2026-12-04T19:32:21.454Z",
+        "recentResults": [1]
       }
     },
     {
@@ -646697,7 +646646,7 @@
       "alive": true,
       "probe": true,
       "hide": false,
-      "needsProxy": false,
+      "needsProxy": true,
       "geoBlocked": false,
       "editName": true,
       "editCountry": true,
@@ -646705,9 +646654,9 @@
       "source": "abtv",
       "replaced_by": null,
       "addedAt": "2026-12-02T07:35:48.000Z",
-      "modifiedAt": "2026-12-04T12:54:55.198Z",
+      "modifiedAt": "2026-12-04T19:33:05.853Z",
       "changed": [
-        "showLanguage"
+        "needsProxy"
       ],
       "streamUrls": [
         "https://vizio.b-cdn.net/vizio-abr/index.m3u8"
@@ -646716,22 +646665,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:21.822Z",
+        "lastProbed": "2026-12-04T19:32:21.822Z",
+        "recentResults": [1]
       }
     },
     {
@@ -646824,22 +646773,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:21.374Z",
+        "lastProbed": "2026-12-04T19:32:21.374Z",
+        "recentResults": [1]
       }
     },
     {
@@ -646867,9 +646816,9 @@
       "source": "abtv",
       "replaced_by": null,
       "addedAt": "2026-12-02T07:35:48.000Z",
-      "modifiedAt": "2026-12-04T12:54:55.198Z",
+      "modifiedAt": "2026-12-04T19:33:05.853Z",
       "changed": [
-        "showLanguage"
+        "slow"
       ],
       "streamUrls": [
         "https://d1zt9t8ot2vk4.cloudfront.net/playlist.m3u8"
@@ -646878,23 +646827,24 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
-      }
+        "lastSeen": "2026-12-04T19:32:22.569Z",
+        "lastProbed": "2026-12-04T19:32:22.569Z",
+        "recentResults": [1]
+      },
+      "slow": true
     },
     {
       "id": "spacesciencenow.us",
@@ -646932,7 +646882,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -646944,9 +646894,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:21.313Z",
         "recentResults": []
       }
     },
@@ -646986,22 +646936,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:21.191Z",
+        "lastProbed": "2026-12-04T19:32:21.191Z",
+        "recentResults": [1]
       }
     },
     {
@@ -647040,7 +646990,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647052,9 +647002,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:21.523Z",
         "recentResults": []
       }
     },
@@ -647094,7 +647044,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647106,9 +647056,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:24.964Z",
         "recentResults": []
       }
     },
@@ -647148,22 +647098,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:22.248Z",
+        "lastProbed": "2026-12-04T19:32:22.248Z",
+        "recentResults": [1]
       }
     },
     {
@@ -647202,7 +647152,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647214,9 +647164,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:21.029Z",
         "recentResults": []
       }
     },
@@ -647238,16 +647188,16 @@
       "probe": true,
       "hide": false,
       "needsProxy": false,
-      "geoBlocked": true,
+      "geoBlocked": false,
       "editName": true,
       "editCountry": true,
       "editChannelLogo": true,
       "source": "abtv",
       "replaced_by": null,
       "addedAt": "2026-12-02T07:35:48.000Z",
-      "modifiedAt": "2026-12-04T12:54:55.198Z",
+      "modifiedAt": "2026-12-04T19:33:05.853Z",
       "changed": [
-        "showLanguage"
+        "geoBlocked"
       ],
       "streamUrls": [
         "https://amg02451-c3-amg02451c1-vizio-us-3670.playouts.now.amagi.tv/playlist.m3u8"
@@ -647256,22 +647206,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:22.450Z",
+        "lastProbed": "2026-12-04T19:32:22.450Z",
+        "recentResults": [1]
       }
     },
     {
@@ -647312,22 +647262,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:22.954Z",
+        "lastProbed": "2026-12-04T19:32:22.954Z",
+        "recentResults": [1]
       }
     },
     {
@@ -647366,22 +647316,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:22.390Z",
+        "lastProbed": "2026-12-04T19:32:22.390Z",
+        "recentResults": [1]
       }
     },
     {
@@ -647420,7 +647370,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647432,9 +647382,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:27.180Z",
         "recentResults": []
       }
     },
@@ -647474,7 +647424,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647486,9 +647436,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:25.542Z",
         "recentResults": []
       }
     },
@@ -647528,7 +647478,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647540,9 +647490,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:26.064Z",
         "recentResults": []
       }
     },
@@ -647564,16 +647514,16 @@
       "probe": true,
       "hide": false,
       "needsProxy": false,
-      "geoBlocked": true,
+      "geoBlocked": false,
       "editName": true,
       "editCountry": true,
       "editChannelLogo": true,
       "source": "abtv",
       "replaced_by": null,
       "addedAt": "2026-12-02T07:35:48.000Z",
-      "modifiedAt": "2026-12-04T12:54:55.199Z",
+      "modifiedAt": "2026-12-04T19:33:05.853Z",
       "changed": [
-        "showLanguage"
+        "geoBlocked"
       ],
       "streamUrls": [
         "https://amg00136-wbd-amg00136c42-vizio-us-9169.playouts.now.amagi.tv/playlist.m3u8"
@@ -647582,22 +647532,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:21.880Z",
+        "lastProbed": "2026-12-04T19:32:21.880Z",
+        "recentResults": [1]
       }
     },
     {
@@ -647636,7 +647586,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647648,9 +647598,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:25.959Z",
         "recentResults": []
       }
     },
@@ -647690,7 +647640,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647702,9 +647652,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:27.832Z",
         "recentResults": []
       }
     },
@@ -647744,7 +647694,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647756,9 +647706,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:26.956Z",
         "recentResults": []
       }
     },
@@ -647798,7 +647748,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647810,9 +647760,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:27.892Z",
         "recentResults": []
       }
     },
@@ -647852,7 +647802,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647864,9 +647814,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:28.455Z",
         "recentResults": []
       }
     },
@@ -647888,16 +647838,16 @@
       "probe": true,
       "hide": false,
       "needsProxy": false,
-      "geoBlocked": true,
+      "geoBlocked": false,
       "editName": true,
       "editCountry": true,
       "editChannelLogo": true,
       "source": "abtv",
       "replaced_by": null,
       "addedAt": "2026-12-02T07:35:48.000Z",
-      "modifiedAt": "2026-12-04T12:54:55.199Z",
+      "modifiedAt": "2026-12-04T19:33:05.853Z",
       "changed": [
-        "showLanguage"
+        "geoBlocked"
       ],
       "streamUrls": [
         "https://amg00136-wbd-amg00136c68-vizio-us-9168.playouts.now.amagi.tv/playlist.m3u8"
@@ -647906,22 +647856,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:23.850Z",
+        "lastProbed": "2026-12-04T19:32:23.850Z",
+        "recentResults": [1]
       }
     },
     {
@@ -647960,7 +647910,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -647972,9 +647922,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:26.779Z",
         "recentResults": []
       }
     },
@@ -648014,7 +647964,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648026,9 +647976,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:28.823Z",
         "recentResults": []
       }
     },
@@ -648068,7 +648018,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648080,9 +648030,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:26.835Z",
         "recentResults": []
       }
     },
@@ -648122,7 +648072,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648134,9 +648084,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:27.514Z",
         "recentResults": []
       }
     },
@@ -648176,7 +648126,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648188,9 +648138,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:28.823Z",
         "recentResults": []
       }
     },
@@ -648230,7 +648180,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648242,9 +648192,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:29.428Z",
         "recentResults": []
       }
     },
@@ -648266,16 +648216,16 @@
       "probe": true,
       "hide": false,
       "needsProxy": false,
-      "geoBlocked": true,
+      "geoBlocked": false,
       "editName": true,
       "editCountry": true,
       "editChannelLogo": true,
       "source": "abtv",
       "replaced_by": null,
       "addedAt": "2026-12-02T07:35:48.000Z",
-      "modifiedAt": "2026-12-04T12:54:55.199Z",
+      "modifiedAt": "2026-12-04T19:33:05.853Z",
       "changed": [
-        "showLanguage"
+        "geoBlocked"
       ],
       "streamUrls": [
         "https://amg00136-wbd-amg00136c44-vizio-us-9172.playouts.now.amagi.tv/playlist.m3u8"
@@ -648284,22 +648234,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:24.912Z",
+        "lastProbed": "2026-12-04T19:32:24.912Z",
+        "recentResults": [1]
       }
     },
     {
@@ -648338,7 +648288,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648350,9 +648300,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:28.823Z",
         "recentResults": []
       }
     },
@@ -648374,16 +648324,16 @@
       "probe": true,
       "hide": false,
       "needsProxy": false,
-      "geoBlocked": true,
+      "geoBlocked": false,
       "editName": true,
       "editCountry": true,
       "editChannelLogo": true,
       "source": "abtv",
       "replaced_by": null,
       "addedAt": "2026-12-02T07:35:48.000Z",
-      "modifiedAt": "2026-12-04T12:54:55.199Z",
+      "modifiedAt": "2026-12-04T19:33:05.853Z",
       "changed": [
-        "showLanguage"
+        "geoBlocked"
       ],
       "streamUrls": [
         "https://amg00136-wbd-amg00136c45-vizio-us-9171.playouts.now.amagi.tv/playlist.m3u8"
@@ -648392,22 +648342,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:25.318Z",
+        "lastProbed": "2026-12-04T19:32:25.318Z",
+        "recentResults": [1]
       }
     },
     {
@@ -648446,7 +648396,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648458,9 +648408,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:29.604Z",
         "recentResults": []
       }
     },
@@ -648500,7 +648450,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648512,9 +648462,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:29.038Z",
         "recentResults": []
       }
     },
@@ -648554,7 +648504,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648566,9 +648516,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:29.984Z",
         "recentResults": []
       }
     },
@@ -648608,7 +648558,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648620,9 +648570,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:29.791Z",
         "recentResults": []
       }
     },
@@ -648662,7 +648612,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648674,9 +648624,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:28.720Z",
         "recentResults": []
       }
     },
@@ -648716,7 +648666,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648728,9 +648678,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:29.169Z",
         "recentResults": []
       }
     },
@@ -648770,7 +648720,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648782,9 +648732,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:32.406Z",
         "recentResults": []
       }
     },
@@ -648824,7 +648774,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648836,9 +648786,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:32.342Z",
         "recentResults": []
       }
     },
@@ -648878,7 +648828,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -648890,9 +648840,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:32.868Z",
         "recentResults": []
       }
     },
@@ -648914,16 +648864,16 @@
       "probe": true,
       "hide": false,
       "needsProxy": false,
-      "geoBlocked": true,
+      "geoBlocked": false,
       "editName": true,
       "editCountry": true,
       "editChannelLogo": true,
       "source": "abtv",
       "replaced_by": null,
       "addedAt": "2026-12-02T07:35:48.000Z",
-      "modifiedAt": "2026-12-04T12:54:55.199Z",
+      "modifiedAt": "2026-12-04T19:33:05.853Z",
       "changed": [
-        "showLanguage"
+        "geoBlocked"
       ],
       "streamUrls": [
         "https://amg00136-wbd-amg00136c69-vizio-us-9167.playouts.now.amagi.tv/playlist.m3u8"
@@ -648932,22 +648882,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:29.206Z",
+        "lastProbed": "2026-12-04T19:32:29.206Z",
+        "recentResults": [1]
       }
     },
     {
@@ -648986,22 +648936,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:29.617Z",
+        "lastProbed": "2026-12-04T19:32:29.617Z",
+        "recentResults": [1]
       }
     },
     {
@@ -649040,7 +648990,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -649052,9 +649002,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:31.586Z",
         "recentResults": []
       }
     },
@@ -649094,7 +649044,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -649106,9 +649056,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:34.368Z",
         "recentResults": []
       }
     },
@@ -649148,7 +649098,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -649160,9 +649110,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:31.886Z",
         "recentResults": []
       }
     },
@@ -649204,22 +649154,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:29.810Z",
+        "lastProbed": "2026-12-04T19:32:29.810Z",
+        "recentResults": [1]
       }
     },
     {
@@ -649258,7 +649208,7 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
@@ -649270,9 +649220,9 @@
         "totalCount": 0,
         "consecutiveAlive": 0,
         "consecutiveFailures": 0,
-        "consecutiveGeoFailures": 0,
+        "consecutiveGeoFailures": 1,
         "lastSeen": null,
-        "lastProbed": null,
+        "lastProbed": "2026-12-04T19:32:33.209Z",
         "recentResults": []
       }
     },
@@ -649312,22 +649262,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:29.922Z",
+        "lastProbed": "2026-12-04T19:32:29.922Z",
+        "recentResults": [1]
       }
     },
     {
@@ -649366,22 +649316,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:30.210Z",
+        "lastProbed": "2026-12-04T19:32:30.210Z",
+        "recentResults": [1]
       }
     },
     {
@@ -649420,22 +649370,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
-          "linkAliveCount": 0
+          "linkTotalCount": 1,
+          "linkAliveCount": 1
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
-        "aliveCount": 0,
-        "totalCount": 0,
-        "consecutiveAlive": 0,
+        "score": 100,
+        "aliveCount": 1,
+        "totalCount": 1,
+        "consecutiveAlive": 1,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastSeen": "2026-12-04T19:32:31.733Z",
+        "lastProbed": "2026-12-04T19:32:31.733Z",
+        "recentResults": [1]
       }
     },
     {
@@ -649476,22 +649426,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 0,
+          "linkTotalCount": 1,
           "linkAliveCount": 0
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": null,
+        "score": 0,
         "aliveCount": 0,
-        "totalCount": 0,
+        "totalCount": 1,
         "consecutiveAlive": 0,
-        "consecutiveFailures": 0,
+        "consecutiveFailures": 1,
         "consecutiveGeoFailures": 0,
         "lastSeen": null,
-        "lastProbed": null,
-        "recentResults": []
+        "lastProbed": "2026-12-04T19:33:05.603Z",
+        "recentResults": [0]
       }
     }
   ]
