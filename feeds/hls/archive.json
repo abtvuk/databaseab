@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T01:15:48.518Z",
-  "total": 574,
+  "generated": "2026-12-12T19:04:03.841Z",
+  "total": 575,
   "channels": [
     {
       "id": "78TV.bg",
@@ -31575,6 +31575,60 @@
       },
       "slow": true,
       "retiredAt": "2026-12-12T01:15:48.508Z"
+    },
+    {
+      "id": "TRA2.do",
+      "name": "TRA 2",
+      "country": "DO",
+      "categories": [
+        "news"
+      ],
+      "languages": [],
+      "showLanguage": false,
+      "channelLogo": "https://i.imgur.com/iwJ42rD.png",
+      "website": "https://www.teleradioamerica2.com/",
+      "tv": true,
+      "radio": false,
+      "ytId": null,
+      "alive": false,
+      "probe": true,
+      "hide": false,
+      "needsProxy": false,
+      "geoBlocked": false,
+      "editName": true,
+      "editCountry": true,
+      "editChannelLogo": true,
+      "source": "iptv",
+      "replaced_by": null,
+      "addedAt": "2026-05-25T06:29:00.000Z",
+      "modifiedAt": "2026-12-12T19:04:03.852Z",
+      "changed": [
+        "moved"
+      ],
+      "streamUrls": [
+        "https://live20.bozztv.com/akamaissh101/ssh101/rctvhdtra/playlist.m3u8"
+      ],
+      "streamMeta": [
+        {
+          "source": "iptv",
+          "referrer": null,
+          "userAgent": null,
+          "linkTotalCount": 137
+        }
+      ],
+      "referrer": null,
+      "userAgent": null,
+      "uptime": {
+        "score": 0,
+        "aliveCount": 38,
+        "totalCount": 224,
+        "consecutiveAlive": 0,
+        "consecutiveFailures": 146,
+        "lastSeen": "2026-06-15T10:53:58.428Z",
+        "lastProbed": "2026-12-12T00:59:40.423Z",
+        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      },
+      "retiredAt": "2026-12-12T19:04:03.833Z"
     }
   ]
 }
