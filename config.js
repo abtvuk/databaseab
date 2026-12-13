@@ -156,6 +156,7 @@ module.exports = {
 
     // Subscription req
     '315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K',
+    'cinerama.uz',
     'kazmazpaz.ru',
   ],
 
