@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T02:50:34.878Z",
-  "total": 620,
+  "generated": "2026-12-18T10:10:13.263Z",
+  "total": 626,
   "channels": [
     {
       "id": "78TV.bg",
@@ -34321,6 +34321,323 @@
       },
       "slow": true,
       "retiredAt": "2026-12-18T02:50:34.871Z"
+    },
+    {
+      "id": "Canal10Cordoba.ar",
+      "name": "Canal 10 Cordoba",
+      "country": "AR",
+      "categories": [],
+      "languages": [],
+      "showLanguage": false,
+      "channelLogo": "https://i.imgur.com/87WCHtd.png",
+      "website": null,
+      "tv": true,
+      "radio": false,
+      "ytId": null,
+      "alive": false,
+      "probe": true,
+      "hide": false,
+      "needsProxy": true,
+      "geoBlocked": false,
+      "editName": true,
+      "editCountry": true,
+      "editChannelLogo": true,
+      "source": "iptv",
+      "replaced_by": null,
+      "addedAt": "2026-05-25T06:29:00.000Z",
+      "modifiedAt": "2026-12-18T10:10:13.292Z",
+      "changed": [
+        "moved"
+      ],
+      "streamUrls": [
+        "https://stream.arcast.net:4443/canal10/ngrp:canal10_all/playlist.m3u8"
+      ],
+      "streamMeta": [
+        {
+          "source": "iptv",
+          "referrer": null,
+          "userAgent": null,
+          "linkTotalCount": 142
+        }
+      ],
+      "referrer": null,
+      "userAgent": null,
+      "uptime": {
+        "score": 0,
+        "aliveCount": 26,
+        "totalCount": 192,
+        "consecutiveAlive": 0,
+        "consecutiveFailures": 155,
+        "lastSeen": "2026-06-21T08:56:13.318Z",
+        "lastProbed": "2026-12-17T17:23:26.398Z",
+        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      },
+      "retiredAt": "2026-12-18T10:10:13.248Z"
+    },
+    {
+      "id": "LTV.de",
+      "name": "L TV",
+      "country": "DE",
+      "categories": [
+        "general"
+      ],
+      "languages": [],
+      "showLanguage": false,
+      "channelLogo": "https://i.imgur.com/HuGaMJj.png",
+      "website": "https://www.l-tv.de/",
+      "tv": true,
+      "radio": false,
+      "ytId": null,
+      "alive": false,
+      "probe": true,
+      "hide": false,
+      "needsProxy": false,
+      "geoBlocked": false,
+      "editName": true,
+      "editCountry": true,
+      "editChannelLogo": true,
+      "source": "iptv",
+      "replaced_by": null,
+      "addedAt": "2026-05-25T06:29:00.000Z",
+      "modifiedAt": "2026-12-18T10:10:13.292Z",
+      "changed": [
+        "moved"
+      ],
+      "streamUrls": [
+        "https://live2.telvi.de/hls/l-tv_s1.m3u8"
+      ],
+      "streamMeta": [
+        {
+          "source": "iptv",
+          "referrer": null,
+          "userAgent": null,
+          "linkTotalCount": 142
+        }
+      ],
+      "referrer": null,
+      "userAgent": null,
+      "uptime": {
+        "score": 0,
+        "aliveCount": 26,
+        "totalCount": 192,
+        "consecutiveAlive": 0,
+        "consecutiveFailures": 155,
+        "lastSeen": "2026-06-21T08:58:50.351Z",
+        "lastProbed": "2026-12-17T17:27:05.933Z",
+        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      },
+      "retiredAt": "2026-12-18T10:10:13.249Z"
+    },
+    {
+      "id": "AnimeVision.es",
+      "name": "Anime Vision",
+      "country": "ES",
+      "categories": [
+        "animation"
+      ],
+      "languages": [],
+      "showLanguage": false,
+      "channelLogo": "https://i.imgur.com/pUpKznl.png",
+      "website": null,
+      "tv": true,
+      "radio": false,
+      "ytId": null,
+      "alive": false,
+      "probe": true,
+      "hide": false,
+      "needsProxy": false,
+      "geoBlocked": false,
+      "editName": true,
+      "editCountry": true,
+      "editChannelLogo": true,
+      "source": "iptv",
+      "replaced_by": null,
+      "addedAt": "2026-05-25T08:34:06.000Z",
+      "modifiedAt": "2026-12-18T10:10:13.292Z",
+      "changed": [
+        "moved"
+      ],
+      "streamUrls": [
+        "https://d1ujfw1zyymzyd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a6fukwkbxmex8/live/fast-channel-animevision-64527ec0/fast-channel-animevision-64527ec0.m3u8"
+      ],
+      "streamMeta": [
+        {
+          "source": "iptv",
+          "referrer": null,
+          "userAgent": null,
+          "linkTotalCount": 142
+        }
+      ],
+      "referrer": null,
+      "userAgent": null,
+      "uptime": {
+        "score": 0,
+        "aliveCount": 26,
+        "totalCount": 192,
+        "consecutiveAlive": 0,
+        "consecutiveFailures": 156,
+        "lastSeen": "2026-06-21T08:59:35.277Z",
+        "lastProbed": "2026-12-17T17:27:43.303Z",
+        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      },
+      "slow": true,
+      "retiredAt": "2026-12-18T10:10:13.250Z"
+    },
+    {
+      "id": "AnimeVisionClassics.es",
+      "name": "Anime Vision Classics",
+      "country": "ES",
+      "categories": [
+        "animation"
+      ],
+      "languages": [],
+      "showLanguage": false,
+      "channelLogo": "https://i.imgur.com/mTaiEE1.png",
+      "website": null,
+      "tv": true,
+      "radio": false,
+      "ytId": null,
+      "alive": false,
+      "probe": true,
+      "hide": false,
+      "needsProxy": false,
+      "geoBlocked": false,
+      "editName": true,
+      "editCountry": true,
+      "editChannelLogo": true,
+      "source": "iptv",
+      "replaced_by": null,
+      "addedAt": "2026-05-25T08:34:06.000Z",
+      "modifiedAt": "2026-12-18T10:10:13.292Z",
+      "changed": [
+        "moved"
+      ],
+      "streamUrls": [
+        "https://d82pyvmcw2kdc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-swfivzrzwamaq/live/fast-channel-animevisionclassics-efc8dc6d/fast-channel-animevisionclassics-efc8dc6d.m3u8"
+      ],
+      "streamMeta": [
+        {
+          "source": "iptv",
+          "referrer": null,
+          "userAgent": null,
+          "linkTotalCount": 142
+        }
+      ],
+      "referrer": null,
+      "userAgent": null,
+      "uptime": {
+        "score": 0,
+        "aliveCount": 26,
+        "totalCount": 192,
+        "consecutiveAlive": 0,
+        "consecutiveFailures": 155,
+        "lastSeen": "2026-06-21T08:59:29.627Z",
+        "lastProbed": "2026-12-17T17:27:43.719Z",
+        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      },
+      "retiredAt": "2026-12-18T10:10:13.250Z"
+    },
+    {
+      "id": "cinemayoruba.in",
+      "name": "Cinema Yoruba",
+      "country": "IN",
+      "categories": [],
+      "languages": [],
+      "showLanguage": false,
+      "channelLogo": null,
+      "website": null,
+      "tv": true,
+      "radio": false,
+      "ytId": null,
+      "alive": false,
+      "probe": true,
+      "hide": false,
+      "needsProxy": false,
+      "geoBlocked": false,
+      "editName": true,
+      "editChannelLogo": true,
+      "source": "famelack",
+      "replaced_by": null,
+      "addedAt": "2026-06-01T06:44:03.000Z",
+      "modifiedAt": "2026-12-18T10:10:13.292Z",
+      "changed": [
+        "moved"
+      ],
+      "streamUrls": [
+        "https://streamdot.broadpeak.io/cff02a74da64d1457f33a61a45801a4f/afxpstr/CinemaYoruba/index.m3u8"
+      ],
+      "streamMeta": [
+        {
+          "linkTotalCount": 142
+        }
+      ],
+      "referrer": null,
+      "userAgent": null,
+      "uptime": {
+        "score": 0,
+        "aliveCount": 19,
+        "totalCount": 179,
+        "consecutiveAlive": 0,
+        "consecutiveFailures": 154,
+        "lastSeen": "2026-06-21T09:01:42.708Z",
+        "lastProbed": "2026-12-17T17:30:09.718Z",
+        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      },
+      "retiredAt": "2026-12-18T10:10:13.251Z"
+    },
+    {
+      "id": "MaharTV.mm",
+      "name": "Mahar TV",
+      "country": "MM",
+      "categories": [
+        "general"
+      ],
+      "languages": [],
+      "showLanguage": false,
+      "channelLogo": "https://i.imgur.com/ig0QECf.png",
+      "website": "http://www.mahartv.com/",
+      "tv": true,
+      "radio": false,
+      "ytId": null,
+      "alive": false,
+      "probe": true,
+      "hide": false,
+      "needsProxy": false,
+      "geoBlocked": false,
+      "editName": true,
+      "editCountry": true,
+      "editChannelLogo": true,
+      "source": "iptv",
+      "replaced_by": null,
+      "addedAt": "2026-05-25T06:29:00.000Z",
+      "modifiedAt": "2026-12-18T10:10:13.292Z",
+      "changed": [
+        "moved"
+      ],
+      "streamUrls": [
+        "https://tv.mahar.live/mahar/website.stream/playlist.m3u8"
+      ],
+      "streamMeta": [
+        {
+          "source": "iptv",
+          "referrer": null,
+          "userAgent": null,
+          "linkTotalCount": 142
+        }
+      ],
+      "referrer": null,
+      "userAgent": null,
+      "uptime": {
+        "score": 0,
+        "aliveCount": 26,
+        "totalCount": 191,
+        "consecutiveAlive": 0,
+        "consecutiveFailures": 156,
+        "lastSeen": "2026-06-21T09:04:13.260Z",
+        "lastProbed": "2026-12-17T17:32:36.318Z",
+        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      },
+      "retiredAt": "2026-12-18T10:10:13.252Z"
     }
   ]
 }
