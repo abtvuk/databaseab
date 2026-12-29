@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T00:29:02.273Z",
+  "generated": "2026-12-29T00:29:40.681Z",
   "total": 11035,
   "channels": [
     {
@@ -550663,53 +550663,6 @@
       }
     },
     {
-      "id": "drool.us",
-      "name": "Drool",
-      "country": "US",
-      "categories": [],
-      "languages": [],
-      "showLanguage": false,
-      "channelLogo": null,
-      "website": null,
-      "tv": true,
-      "radio": false,
-      "ytId": null,
-      "alive": false,
-      "probe": true,
-      "hide": false,
-      "needsProxy": false,
-      "geoBlocked": false,
-      "editName": true,
-      "editChannelLogo": true,
-      "source": "famelack",
-      "replaced_by": null,
-      "addedAt": "2026-05-29T08:12:12.000Z",
-      "modifiedAt": "2026-11-13T05:13:12.000Z",
-      "changed": [
-        "showLanguage"
-      ],
-      "streamUrls": [
-        "https://d119f55zk8yovc.cloudfront.net/Drool.m3u8"
-      ],
-      "streamMeta": [
-        {
-          "linkTotalCount": 152
-        }
-      ],
-      "referrer": null,
-      "userAgent": null,
-      "uptime": {
-        "score": 0,
-        "aliveCount": 39,
-        "totalCount": 214,
-        "consecutiveAlive": 0,
-        "consecutiveFailures": 163,
-        "lastSeen": "2026-07-01T17:51:32.234Z",
-        "lastProbed": "2026-12-27T17:51:44.533Z",
-        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-      }
-    },
-    {
       "id": "DryBarComedyPlus.us",
       "name": "Dry Bar Comedy+",
       "country": "US",
@@ -658309,16 +658262,16 @@
       "source": "iptv",
       "replaced_by": null,
       "addedAt": "2026-06-08T06:26:46.000Z",
-      "modifiedAt": "2026-12-23T21:09:34.976Z",
+      "modifiedAt": "2026-12-29T00:29:40.871Z",
       "changed": [
-        "slow"
+        "streamMeta",
+        "streamUrls"
       ],
       "streamUrls": [
         "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
         "https://dethich.pw/vtv1/index.m3u8",
         "https://live-a.fptplay53.net/live/media/vtv1/live247-hls-avc/index.m3u8",
         "https://live.fptplay53.net/live/media/vtv1/live247-hls-avc/index.m3u8",
-        "https://vips-livecdn.fptplay.net/live/media/vtv1/live247-hls-avc/index.m3u8",
         "https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd"
       ],
       "streamMeta": [
@@ -658340,40 +658293,34 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 152,
+          "linkTotalCount": 153,
           "linkAliveCount": 18
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 154,
+          "linkTotalCount": 155,
           "linkAliveCount": 19
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 59
-        },
-        {
-          "source": "iptv",
-          "referrer": null,
-          "userAgent": null,
-          "linkTotalCount": 43
+          "linkTotalCount": 44
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 66,
-        "totalCount": 209,
-        "consecutiveAlive": 30,
+        "aliveCount": 67,
+        "totalCount": 210,
+        "consecutiveAlive": 31,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-12-27T19:54:30.085Z",
-        "lastProbed": "2026-12-27T19:54:30.085Z",
-        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-12-29T00:29:32.380Z",
+        "lastProbed": "2026-12-29T00:29:32.380Z",
+        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       }
     },
     {
@@ -658661,21 +658608,21 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 69,
+          "linkTotalCount": 70,
           "linkAliveCount": 7
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 182,
+          "linkTotalCount": 183,
           "linkAliveCount": 34
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 184,
+          "linkTotalCount": 185,
           "linkAliveCount": 37
         }
       ],
@@ -658683,13 +658630,13 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 86,
-        "totalCount": 239,
-        "consecutiveAlive": 27,
+        "aliveCount": 87,
+        "totalCount": 240,
+        "consecutiveAlive": 28,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-12-27T19:54:32.318Z",
-        "lastProbed": "2026-12-27T19:54:32.318Z",
-        "recentResults": [0, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-12-29T00:29:35.051Z",
+        "lastProbed": "2026-12-29T00:29:35.052Z",
+        "recentResults": [1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -659012,28 +658959,28 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 19,
-          "linkAliveCount": 19
-        },
-        {
-          "source": "iptv",
-          "referrer": null,
-          "userAgent": null,
-          "linkTotalCount": 66,
-          "linkAliveCount": 8
-        },
-        {
-          "source": "iptv",
-          "referrer": null,
-          "userAgent": null,
-          "linkTotalCount": 160,
+          "linkTotalCount": 20,
           "linkAliveCount": 20
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 158,
+          "linkTotalCount": 67,
+          "linkAliveCount": 8
+        },
+        {
+          "source": "iptv",
+          "referrer": null,
+          "userAgent": null,
+          "linkTotalCount": 161,
+          "linkAliveCount": 20
+        },
+        {
+          "source": "iptv",
+          "referrer": null,
+          "userAgent": null,
+          "linkTotalCount": 159,
           "linkAliveCount": 17
         }
       ],
@@ -659041,13 +658988,13 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 62,
-        "totalCount": 253,
-        "consecutiveAlive": 19,
+        "aliveCount": 63,
+        "totalCount": 254,
+        "consecutiveAlive": 20,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-12-27T19:54:33.389Z",
-        "lastProbed": "2026-12-27T19:54:33.389Z",
-        "recentResults": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-12-29T00:29:40.602Z",
+        "lastProbed": "2026-12-29T00:29:40.602Z",
+        "recentResults": [0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -659090,21 +659037,21 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 19,
-          "linkAliveCount": 18
+          "linkTotalCount": 20,
+          "linkAliveCount": 19
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 70,
+          "linkTotalCount": 71,
           "linkAliveCount": 10
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 164,
+          "linkTotalCount": 165,
           "linkAliveCount": 21
         }
       ],
@@ -659112,13 +659059,13 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 61,
-        "totalCount": 257,
-        "consecutiveAlive": 14,
+        "aliveCount": 62,
+        "totalCount": 258,
+        "consecutiveAlive": 15,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-12-27T19:54:23.658Z",
-        "lastProbed": "2026-12-27T19:54:23.658Z",
-        "recentResults": [1, 1, 1, 0, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-12-29T00:29:33.425Z",
+        "lastProbed": "2026-12-29T00:29:33.425Z",
+        "recentResults": [1, 1, 0, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -659162,28 +659109,28 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 19,
-          "linkAliveCount": 19
+          "linkTotalCount": 20,
+          "linkAliveCount": 20
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 64,
+          "linkTotalCount": 65,
           "linkAliveCount": 8
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 162,
+          "linkTotalCount": 163,
           "linkAliveCount": 23
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 160,
+          "linkTotalCount": 161,
           "linkAliveCount": 21
         }
       ],
@@ -659191,13 +659138,13 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 61,
-        "totalCount": 255,
-        "consecutiveAlive": 19,
+        "aliveCount": 62,
+        "totalCount": 256,
+        "consecutiveAlive": 20,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-12-27T19:54:32.502Z",
-        "lastProbed": "2026-12-27T19:54:32.502Z",
-        "recentResults": [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-12-29T00:29:39.957Z",
+        "lastProbed": "2026-12-29T00:29:39.957Z",
+        "recentResults": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -659297,21 +659244,21 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 119,
+          "linkTotalCount": 120,
           "linkAliveCount": 22
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
-        "score": 100,
+        "score": 90,
         "aliveCount": 58,
-        "totalCount": 208,
-        "consecutiveAlive": 13,
-        "consecutiveFailures": 0,
+        "totalCount": 209,
+        "consecutiveAlive": 0,
+        "consecutiveFailures": 1,
         "lastSeen": "2026-12-27T19:53:43.497Z",
-        "lastProbed": "2026-12-27T19:53:43.497Z",
-        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastProbed": "2026-12-29T00:29:13.258Z",
+        "recentResults": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0]
       }
     },
     {
@@ -660304,7 +660251,7 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 140,
+          "linkTotalCount": 141,
           "linkAliveCount": 3
         }
       ],
@@ -660312,13 +660259,13 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 112,
-        "totalCount": 140,
-        "consecutiveAlive": 17,
+        "aliveCount": 113,
+        "totalCount": 141,
+        "consecutiveAlive": 18,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-12-27T19:54:31.688Z",
-        "lastProbed": "2026-12-27T19:54:31.688Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-12-29T00:29:29.683Z",
+        "lastProbed": "2026-12-29T00:29:29.683Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       }
     },
     {
@@ -660363,7 +660310,7 @@
           "linkAliveCount": 213
         },
         {
-          "linkTotalCount": 59,
+          "linkTotalCount": 60,
           "linkAliveCount": 1
         }
       ],
@@ -660371,13 +660318,13 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 272,
-        "totalCount": 292,
-        "consecutiveAlive": 17,
+        "aliveCount": 273,
+        "totalCount": 293,
+        "consecutiveAlive": 18,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-12-27T19:54:31.703Z",
-        "lastProbed": "2026-12-27T19:54:31.703Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-12-29T00:29:29.528Z",
+        "lastProbed": "2026-12-29T00:29:29.528Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       }
     },
     {
@@ -660759,21 +660706,21 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 228,
-          "linkAliveCount": 203
+          "linkTotalCount": 229,
+          "linkAliveCount": 204
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 269,
-        "totalCount": 308,
-        "consecutiveAlive": 13,
+        "aliveCount": 270,
+        "totalCount": 309,
+        "consecutiveAlive": 14,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-12-27T19:54:20.405Z",
-        "lastProbed": "2026-12-27T19:54:20.405Z",
-        "recentResults": [1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-12-29T00:29:15.477Z",
+        "lastProbed": "2026-12-29T00:29:15.477Z",
+        "recentResults": [1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -660816,21 +660763,21 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 214,
-          "linkAliveCount": 208
+          "linkTotalCount": 215,
+          "linkAliveCount": 209
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 268,
-        "totalCount": 285,
-        "consecutiveAlive": 13,
+        "aliveCount": 269,
+        "totalCount": 286,
+        "consecutiveAlive": 14,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-12-27T19:54:18.523Z",
-        "lastProbed": "2026-12-27T19:54:18.523Z",
-        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-12-29T00:29:16.365Z",
+        "lastProbed": "2026-12-29T00:29:16.365Z",
+        "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -660929,22 +660876,22 @@
         {
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 29,
-          "linkAliveCount": 24
+          "linkTotalCount": 30,
+          "linkAliveCount": 25
         }
       ],
       "referrer": null,
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 24,
-        "totalCount": 29,
-        "consecutiveAlive": 23,
+        "aliveCount": 25,
+        "totalCount": 30,
+        "consecutiveAlive": 24,
         "consecutiveFailures": 0,
         "consecutiveGeoFailures": 0,
-        "lastSeen": "2026-12-27T19:54:10.125Z",
-        "lastProbed": "2026-12-27T19:54:10.125Z",
-        "recentResults": [0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+        "lastSeen": "2026-12-29T00:29:06.903Z",
+        "lastProbed": "2026-12-29T00:29:06.903Z",
+        "recentResults": [0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       },
       "slow": true
     },
@@ -661125,25 +661072,25 @@
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 195,
+          "linkTotalCount": 196,
           "linkAliveCount": 166
         },
         {
-          "linkTotalCount": 193,
-          "linkAliveCount": 193
+          "linkTotalCount": 194,
+          "linkAliveCount": 194
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 193,
+          "linkTotalCount": 194,
           "linkAliveCount": 166
         },
         {
           "source": "iptv",
           "referrer": null,
           "userAgent": null,
-          "linkTotalCount": 36,
+          "linkTotalCount": 37,
           "linkAliveCount": 9
         }
       ],
@@ -661151,12 +661098,12 @@
       "userAgent": null,
       "uptime": {
         "score": 100,
-        "aliveCount": 272,
-        "totalCount": 283,
-        "consecutiveAlive": 245,
+        "aliveCount": 273,
+        "totalCount": 284,
+        "consecutiveAlive": 246,
         "consecutiveFailures": 0,
-        "lastSeen": "2026-12-27T19:54:17.901Z",
-        "lastProbed": "2026-12-27T19:54:17.901Z",
+        "lastSeen": "2026-12-29T00:29:24.302Z",
+        "lastProbed": "2026-12-29T00:29:24.302Z",
         "recentResults": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
       }
     },
